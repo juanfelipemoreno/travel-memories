@@ -1,0 +1,3 @@
+import * as SQLite from 'expo-sqlite';
+
+export const db = SQLite.openDatabaseSync('travel_memories.db');
