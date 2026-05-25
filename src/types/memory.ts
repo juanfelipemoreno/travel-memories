@@ -1,17 +1,11 @@
 export interface Memory {
     id: number;
-
-    tittle: string;
-
+    title: string;
     description: string;
-
     imageUri: string;
-
-    latitude: number;
-
-    longitude: number;
-
+    latitude: number | null;
+    longitude: number | null;
+    locationName: string;
     createdAt: string;
-
-    favorite: boolean;
+    favorite: number;
 }
